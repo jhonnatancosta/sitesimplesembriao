@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Painel Admin · Embriões Elite</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="admin-panel.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <h2><i class="fas fa-cog"></i> Painel Administrativo - Embriões Elite</h2>
+      <div><button id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Sair</button></div>
+    </header>
+
+    <div class="stats" id="statsArea"></div>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="produtos">📦 Produtos</button>
+      <button class="tab" data-tab="estoque">📦 Reabastecer</button>
+      <button class="tab" data-tab="ia">🤖 Respostas da IA</button>
+      <button class="tab" data-tab="leads">👥 Leads</button>
+      <button class="tab" data-tab="vendas">📊 Vendas</button>
+      <button class="tab" data-tab="config">⚙️ Configurações</button>
+    </nav>
+
+    <main>
+      <section id="produtos" class="tab-content active">
+        <h3>Gerenciar Embriões</h3>
+        <button onclick="showProductForm()">+ Novo Embrião</button>
+        <div id="productList"></div>
+        <div id="productForm" class="form-card" style="display:none;">
+          <h4 id="formTitle">Adicionar/Editar</h4>
+          <input type="hidden" id="productId">
+          <input type="text" id="prodBreed" placeholder="Raça" required>
+          <input type="text" id="prodName" placeholder="Nome" required>
+          <input type="text" id="prodGenetics" placeholder="Genética">
+          <input type="number" id="prodPrice" placeholder="Preço (R$)" required>
+          <input type="number" id="prodStock" placeholder="Estoque" required>
+          <input type="text" id="prodImage" placeholder="URL da imagem">
+          <select id="prodSex">
+            <option>Fêmea</option>
+            <option>Macho</option>
+          </select>
+          <input type="text" id="prodInstallment" placeholder="Parcela (ex: 12x R$ 350)">
+          <div class="form-buttons">
+            <button onclick="saveProduct()">Salvar</button>
+            <button onclick="cancelProductForm()">Cancelar</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="estoque" class="tab-content">
+        <h3>Produtos sem estoque</h3>
+        <div id="outOfStockList"></div>
+      </section>
+
+      <section id="ia" class="tab-content">
+        <h3>Configurar Respostas da IA</h3>
+        <div id="iaList"></div>
+        <button onclick="showIaForm()">+ Nova Regra</button>
+        <div id="iaForm" class="form-card" style="display:none;">
+          <input type="text" id="iaKeywords" placeholder="Palavras-chave (separadas por vírgula)">
+          <textarea id="iaAnswer" rows="3" placeholder="Resposta da IA"></textarea>
+          <div class="form-buttons">
+            <button onclick="saveIaResponse()">Salvar</button>
+            <button onclick="cancelIaForm()">Cancelar</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="leads" class="tab-content">
+        <h3>Leads capturados pelo chat</h3>
+        <div id="leadsList"></div>
+      </section>
+
+      <section id="vendas" class="tab-content">
+        <h3>Histórico de Vendas</h3>
+        <div class="action-bar">
+          <button onclick="zerarVendasDia()">Zerar vendas do dia</button>
+          <button onclick="exportarHistoricoVendas()">Exportar histórico</button>
+        </div>
+        <div class="history-tabs" id="historyTabs">
+          <button class="history-tab active" data-period="diario">Diário</button>
+          <button class="history-tab" data-period="semanal">Semanal</button>
+          <button class="history-tab" data-period="mensal">Mensal</button>
+        </div>
+        <div class="history-stats" id="historyStats"></div>
+        <div class="history-list" id="historyList"></div>
+        <div class="total-geral">Total geral: <strong id="totalGeralVendas">R$ 0</strong></div>
+      </section>
+
+      <section id="config" class="tab-content">
+        <h3>Configurações de segurança</h3>
+        <form id="configForm">
+          <label>Novo usuário:</label>
+          <input type="text" id="newUser" placeholder="Usuário">
+          <label>Nova senha:</label>
+          <input type="password" id="newPass" placeholder="Nova senha">
+          <label>Confirmar senha:</label>
+          <input type="password" id="confirmPass" placeholder="Confirmar">
+          <label>Email de recuperação:</label>
+          <input type="email" id="recoveryEmail" placeholder="email@exemplo.com">
+          <button type="submit">Salvar alterações</button>
+        </form>
+        <div class="config-actions">
+          <button onclick="exportarDados()">Exportar todos os dados (JSON)</button>
+          <button onclick="restaurarPadrao()" class="btn-danger">Restaurar produtos padrão</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="admin-panel.js"></script>
+</body>
+
+</html>

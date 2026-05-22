@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description"
+    content="Genética de ponta em embriões bovinos. Compre embriões de alta performance com segurança, financiamento facilitado e atendimento humanizado por IA.">
+  <meta name="keywords"
+    content="embrião bovino, genética bovina, embriões de elite, venda de embriões, fertilização in vitro, bovinocultura">
+  <meta name="author" content="DEV-SISTEMA">
+  <meta property="og:title" content="Embriões Elite – Genética que Transforma">
+  <meta property="og:description"
+    content="Os melhores embriões bovinos com rastreabilidade e garantia. Atendimento inteligente 24/7.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Embriões Elite | Genética Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <div class="nav-inner">
+        <div class="logo">Embriões<span>Elite</span></div>
+        <ul class="nav-links">
+          <li><a href="#">Início</a></li>
+          <li><a href="#produtos">Embriões</a></li>
+          <li><a href="#sobre">Genética</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="#" class="btn-wpp-nav" id="navWppBtn"><i class="fab fa-whatsapp"></i> Atendente IA</a></li>
+        </ul>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge"><i class="fas fa-dna"></i> Genética certificada</div>
+          <h1>O futuro da pecuária começa com um embrião de elite</h1>
+          <p>Embriões bovinos de alta performance, com rastreabilidade, laudos e garantia. Aumente a produtividade do
+            seu rebanho.</p>
+          <div class="buttons-group">
+            <a href="#produtos" class="btn-primary"><i class="fas fa-search"></i> Ver catálogo</a>
+            <button class="btn-outline" id="heroChatBtn"><i class="fas fa-comment-dots"></i> Consultar IA</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://g.top4top.io/p_3789qsggk1.png" alt="Embrião bovino">
+        </div>
+      </div>
+    </section>
+
+    <div class="container" id="produtos">
+      <div class="filters-bar">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="🔍 Buscar por raça, touro...">
+        </div>
+        <div class="filter-group" id="breedFilters"></div>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+
+    <section id="sobre" class="container" style="margin: 3rem auto;">
+      <h2>Por que escolher nossos embriões?</h2>
+      <div class="features-grid">
+        <article>
+          <i class="fas fa-flask" aria-hidden="true"></i>
+          <h3>FIV de ponta</h3>
+          <p>Laboratório próprio com rastreabilidade genética.</p>
+        </article>
+        <article>
+          <i class="fas fa-chart-line" aria-hidden="true"></i>
+          <h3>+30% produtividade</h3>
+          <p>Comprovado em rebanhos parceiros.</p>
+        </article>
+        <article>
+          <i class="fas fa-truck-fast" aria-hidden="true"></i>
+          <h3>Entrega segura</h3>
+          <p>Tanques criogênicos e transporte especializado.</p>
+        </article>
+        <article>
+          <i class="fas fa-dna" aria-hidden="true"></i>
+          <h3>100% rastreável</h3>
+          <p>Genealogia completa de todos os embriões.</p>
+        </article>
+        <article>
+          <i class="fas fa-hand-holding-usd" aria-hidden="true"></i>
+          <h3>Financiamento facilitado</h3>
+          <p>Parcele em até 12x sem juros.</p>
+        </article>
+        <article>
+          <i class="fas fa-trophy" aria-hidden="true"></i>
+          <h3>Campeões de pista</h3>
+          <p>Genética de animais premiados.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="linhagens" class="container" style="margin: 3rem auto;">
+      <h2>Nossas Linhagens Genéticas</h2>
+      <div class="products-grid">
+        <article class="embryo-card">
+          <div class="card-img">
+            <img src="https://f.top4top.io/p_3789vkvy91.png" alt="Touro Garouro">
+          </div>
+          <div class="card-body">
+            <div class="breed">Nelore PO</div>
+            <h3 class="title">Touro Garouro</h3>
+            <div class="genetics">EPD diferenciado | Fertilidade comprovada</div>
+            <div class="price">Dose: R$ 1.200</div>
+            <button class="btn-primary" onclick="redirectWhatsApp('Interesse na genética do Touro Garouro - Nelore')"
+              style="width: 100%; justify-content: center;">
+              <i class="fab fa-whatsapp"></i> Consultar
+            </button>
+          </div>
+        </article>
+        <article class="embryo-card">
+          <div class="card-img">
+            <img src="https://a.top4top.io/p_37896rruk1.png" alt="Touro Black Thunder">
+          </div>
+          <div class="card-body">
+            <div class="breed">Angus Certificado</div>
+            <h3 class="title">Touro Black Thunder</h3>
+            <div class="genetics">Marmorização superior | Precocidade</div>
+            <div class="price">Dose: R$ 1.450</div>
+            <button class="btn-primary"
+              onclick="redirectWhatsApp('Interesse na genética do Touro Black Thunder - Angus')"
+              style="width: 100%; justify-content: center;">
+              <i class="fab fa-whatsapp"></i> Consultar
+            </button>
+          </div>
+        </article>
+        <article class="embryo-card">
+          <div class="card-img">
+            <img src="https://f.top4top.io/p_37895tlok1.png" alt="Doadora JADE FIV">
+          </div>
+          <div class="card-body">
+            <div class="breed">Nelore FIV</div>
+            <h3 class="title">Doadora JADE</h3>
+            <div class="genetics">Alta produção de embriões | Genética TOP</div>
+            <div class="price">Embrião: R$ 3.800</div>
+            <button class="btn-primary" onclick="redirectWhatsApp('Interesse na genética da Doadora JADE FIV')"
+              style="width: 100%; justify-content: center;">
+              <i class="fab fa-whatsapp"></i> Consultar
+            </button>
+          </div>
+        </article>
+        <article class="embryo-card">
+          <div class="card-img">
+            <img src="https://a.top4top.io/p_3789wmw4u1.png" alt="Touro Indian Gold">
+          </div>
+          <div class="card-body">
+            <div class="breed">Brahman Branco</div>
+            <h3 class="title">Touro Indian Gold</h3>
+            <div class="genetics">Adaptabilidade tropical | Ganho de peso</div>
+            <div class="price">Dose: R$ 1.100</div>
+            <button class="btn-primary"
+              onclick="redirectWhatsApp('Interesse na genética do Touro Indian Gold - Brahman')"
+              style="width: 100%; justify-content: center;">
+              <i class="fab fa-whatsapp"></i> Consultar
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <h4>Embriões Elite</h4>
+          <p>Genética que transforma resultados.</p>
+          <p><i class="fas fa-map-marker-alt"></i> Mato Grosso, Brasil</p>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <p><i class="fab fa-whatsapp"></i> (65) 9 8104-7790</p>
+          <p><i class="far fa-envelope"></i> contato@embrioeselite.com</p>
+        </div>
+        <div>
+          <h4>Redes Sociais</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2026 Embriões Elite. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <button class="chat-widget" id="chatWidget" aria-label="Abrir chat">
+    <i class="fas fa-robot"></i>
+  </button>
+
+  <div class="chat-container" id="chatContainer">
+    <div class="chat-header">
+      <span><i class="fas fa-brain"></i> Assistente IA – Genética</span>
+      <i class="fas fa-times" id="closeChat" style="cursor:pointer"></i>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="message bot">🐮 Olá! Sou o assistente virtual da Embriões Elite. Posso ajudar com preços, raças,
+        formas de pagamento e até transferir para um atendente humano. Pergunte à vontade!</div>
+    </div>
+    <div class="quick-buttons" id="quickButtons"></div>
+    <div class="chat-input-area">
+      <input class="chat-input" id="chatInput" placeholder="Digite sua mensagem...">
+      <button class="chat-send" id="sendChat">Enviar</button>
+    </div>
+  </div>
+
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModalBtn" class="modal-close">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
